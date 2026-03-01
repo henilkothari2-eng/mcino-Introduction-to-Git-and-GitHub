@@ -1,0 +1,7 @@
+From https://github.com/henilkothari2-eng/mcino-Introduction-to-Git-and-GitHub
+ * branch            bug-fix-typo -> FETCH_HEAD
+Updating e0895bb..7118448
+Fast-forward
+ file.txt | 1 +
+ 1 file changed, 1 insertion(+)
+ create mode 100644 file.txt
